@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+environment/
+venv/
+env/
+.DS_Store
+*.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+environment/
+venv/
+env/
+.DS_Store
+*.pkl
+
